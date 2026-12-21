@@ -49,6 +49,7 @@ Mathematics & Computing undergrad at RGIPT | ML & AI Enthusiast | Competitive Pr
 |  |
 | ------- |
 | [0172-factorial-trailing-zeroes](https://github.com/KeshavSharma57/cpp-dsa-solutions/tree/master/0172-factorial-trailing-zeroes) |
+| [0258-add-digits](https://github.com/KeshavSharma57/cpp-dsa-solutions/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/KeshavSharma57/cpp-dsa-solutions/tree/master/0263-ugly-number) |
 | [0372-super-pow](https://github.com/KeshavSharma57/cpp-dsa-solutions/tree/master/0372-super-pow) |
 | [0633-sum-of-square-numbers](https://github.com/KeshavSharma57/cpp-dsa-solutions/tree/master/0633-sum-of-square-numbers) |
@@ -100,4 +101,12 @@ Mathematics & Computing undergrad at RGIPT | ML & AI Enthusiast | Competitive Pr
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/KeshavSharma57/cpp-dsa-solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
+## Simulation
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/KeshavSharma57/cpp-dsa-solutions/tree/master/0258-add-digits) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/KeshavSharma57/cpp-dsa-solutions/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
